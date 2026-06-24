@@ -37,6 +37,7 @@ exports.customErrorResponse = (res, statusCode = 501,message,errors = {}) => {
     errors,
   };
   return res.status(statusCode).json(resData);
+  
 };
 
 

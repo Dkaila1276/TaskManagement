@@ -1,0 +1,30 @@
+# .gitignore
+
+# Dependencies
+node_modules/
+
+# Environment
+.env
+.env.local
+
+# Build
+build/
+dist/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Testing
+coverage/
